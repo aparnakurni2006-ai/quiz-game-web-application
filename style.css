@@ -1,73 +1,66 @@
-body{
-font-family:Arial;
-background:linear-gradient(135deg,#1e3c72,#2a5298);
-display:flex;
-justify-content:center;
-align-items:center;
-height:100vh;
-margin:0;
-color:white;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
-.container{
-background:#1c2541;
-padding:30px;
-border-radius:10px;
-width:450px;
-text-align:center;
-box-shadow:0 10px 30px rgba(0,0,0,0.5);
+/* Navigation bar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    transition: 0.4s;
+    z-index: 1000;
 }
 
-button{
-padding:10px 15px;
-margin-top:10px;
-border:none;
-border-radius:5px;
-cursor:pointer;
-font-size:16px;
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
 }
 
-button:hover{
-transform:scale(1.05);
+/* Menu */
+nav ul {
+    list-style: none;
+    display: flex;
 }
 
-#answers{
-display:flex;
-flex-direction:column;
-gap:10px;
-margin-top:15px;
+nav ul li {
+    margin: 0 15px;
 }
 
-.answer-btn{
-background:white;
-color:black;
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
 }
 
-.correct{
-background:green;
-color:white;
+/* Hover Effect */
+nav ul li a:hover {
+    color: yellow;
 }
 
-.wrong{
-background:red;
-color:white;
+/* Navbar style after scrolling */
+nav.scrolled {
+    background: #222;
+    padding: 15px 50px;
 }
 
-.hide{
-display:none;
-}
-
-.progress{
-width:100%;
-background:#444;
-height:8px;
-margin-bottom:10px;
-border-radius:5px;
-}
-
-#progress-bar{
-height:8px;
-background:#00d4ff;
-width:0%;
-border-radius:5px;
+/* Sections */
+.section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    background: linear-gradient(120deg, #2b5876, #4e4376);
+    color: white;
 }
